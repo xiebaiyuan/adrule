@@ -133,4 +133,8 @@ This project would not exist without the incredible work of the open-source comm
 
 ## 📄 License
 
-MIT
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](./LICENSE)
+
+MIT + NO CLAUDE License (MITNC-1.0). Full text in [LICENSE](./LICENSE).
+
+MIT terms for everyone except Anthropic, PBC and its affiliates, which get no license or right of any kind, including no right to access, train on, evaluate on, or mine this project.
